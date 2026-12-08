@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-08 10:15:45 UTC",
+  "last_updated_utc": "2026-12-08 11:29:34 UTC",
   "instrument_count": 25,
   "error_count": 0,
   "benchmarks": {
@@ -5618,12 +5618,12 @@
       "debt_to_equity": 71.28,
       "payout_ratio": 9.5161,
       "next_earnings_date": null,
-      "target_mean": 0.9551851,
-      "target_high": 1.041544,
-      "target_low": 0.8094285,
+      "target_mean": 0.9554435,
+      "target_high": 1.0418258,
+      "target_low": 0.80964744,
       "num_analysts": 14,
       "recommendation": "buy",
-      "upside_to_target_pct": 20.15,
+      "upside_to_target_pct": 20.18,
       "target_status": "covered",
       "history": [
         {
