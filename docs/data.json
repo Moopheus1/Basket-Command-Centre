@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-24 05:15:46 UTC",
+  "last_updated_utc": "2026-12-24 06:15:43 UTC",
   "instrument_count": 25,
   "error_count": 0,
   "benchmarks": {
@@ -116,12 +116,12 @@
       "debt_to_equity": 37.89,
       "payout_ratio": 0.10569999,
       "next_earnings_date": "2026-10-29",
-      "target_mean": 101.6991,
-      "target_high": 134.41031,
-      "target_low": 59.737656,
+      "target_mean": 101.71645,
+      "target_high": 134.43324,
+      "target_low": 59.747852,
       "num_analysts": 23,
       "recommendation": "buy",
-      "upside_to_target_pct": 78.26,
+      "upside_to_target_pct": 78.29,
       "target_status": "covered",
       "history": [
         {
@@ -2478,7 +2478,7 @@
       "target_high": 3.25,
       "target_low": 2.45,
       "num_analysts": 16,
-      "recommendation": "strong_buy",
+      "recommendation": "none",
       "upside_to_target_pct": 34.62,
       "target_status": "covered",
       "history": [
@@ -2871,7 +2871,7 @@
       "target_high": 1.04,
       "target_low": 0.76,
       "num_analysts": 9,
-      "recommendation": "buy",
+      "recommendation": "none",
       "upside_to_target_pct": 12.18,
       "target_status": "covered",
       "history": [
@@ -4050,7 +4050,7 @@
       "target_high": 0.98,
       "target_low": 0.55,
       "num_analysts": 11,
-      "recommendation": "hold",
+      "recommendation": "none",
       "upside_to_target_pct": 21.26,
       "target_status": "covered",
       "history": [
@@ -5618,11 +5618,11 @@
       "debt_to_equity": 71.28,
       "payout_ratio": 9.5161,
       "next_earnings_date": null,
-      "target_mean": 0.94216955,
-      "target_high": 1.0371095,
-      "target_low": 0.7941296,
+      "target_mean": 0.9421361,
+      "target_high": 1.0370728,
+      "target_low": 0.7941014,
       "num_analysts": 14,
-      "recommendation": "buy",
+      "recommendation": "none",
       "upside_to_target_pct": 19.26,
       "target_status": "covered",
       "history": [
@@ -6015,7 +6015,7 @@
       "target_high": 2.83,
       "target_low": 2.14,
       "num_analysts": 16,
-      "recommendation": "strong_buy",
+      "recommendation": "none",
       "upside_to_target_pct": 22.83,
       "target_status": "covered",
       "history": [
@@ -6408,7 +6408,7 @@
       "target_high": 1.05,
       "target_low": 0.82,
       "num_analysts": 16,
-      "recommendation": "buy",
+      "recommendation": "none",
       "upside_to_target_pct": 12.09,
       "target_status": "covered",
       "history": [
@@ -7587,7 +7587,7 @@
       "target_high": 2.05,
       "target_low": 1.55,
       "num_analysts": 15,
-      "recommendation": "hold",
+      "recommendation": "none",
       "upside_to_target_pct": 11.33,
       "target_status": "covered",
       "history": [
@@ -8373,7 +8373,7 @@
       "target_high": 1.55,
       "target_low": 1.06,
       "num_analysts": 15,
-      "recommendation": "buy",
+      "recommendation": "none",
       "upside_to_target_pct": 25.49,
       "target_status": "covered",
       "history": [
