@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-31 07:34:01 UTC",
+  "last_updated_utc": "2026-12-31 15:44:10 UTC",
   "instrument_count": 25,
   "error_count": 0,
   "benchmarks": {
@@ -34,9 +34,9 @@
       "currency": "HKD",
       "last_price": 7.38,
       "last_date": "2026-12-31",
-      "change_1d_pct": 0.41,
-      "change_1w_pct": -0.74,
-      "change_1m_pct": -2.98,
+      "change_1d_pct": -0.14,
+      "change_1w_pct": -1.8,
+      "change_1m_pct": -3.86,
       "change_ytd_pct": -38.09
     }
   },
@@ -84,12 +84,12 @@
     {
       "category": "HK/SGX ETF",
       "count": 2,
-      "avg_1d_pct": 0.2,
-      "avg_1w_pct": -0.98,
-      "avg_1m_pct": -2.76,
+      "avg_1d_pct": -0.24,
+      "avg_1w_pct": -1.92,
+      "avg_1m_pct": -2.54,
       "benchmark": "^HSI",
       "benchmark_1m_pct": -0.12,
-      "rel_to_benchmark_1m_pct": -2.64
+      "rel_to_benchmark_1m_pct": -2.42
     }
   ],
   "instruments": [
@@ -116,12 +116,12 @@
       "debt_to_equity": 37.89,
       "payout_ratio": 0.10569999,
       "next_earnings_date": "2026-10-29",
-      "target_mean": 101.90978,
-      "target_high": 134.81163,
-      "target_low": 59.916023,
+      "target_mean": 101.92712,
+      "target_high": 134.83458,
+      "target_low": 59.926216,
       "num_analysts": 23,
       "recommendation": "buy",
-      "upside_to_target_pct": 70.13,
+      "upside_to_target_pct": 70.16,
       "target_status": "covered",
       "history": [
         {
@@ -889,14 +889,14 @@
       "yfinance_keystats_url": "https://finance.yahoo.com/quote/3067.HK/key-statistics",
       "last_price": 7.38,
       "last_date": "2026-12-31",
-      "change_1d_pct": 0.41,
-      "change_1w_pct": -0.74,
-      "change_1m_pct": -2.98,
+      "change_1d_pct": -0.14,
+      "change_1w_pct": -1.8,
+      "change_1m_pct": -3.86,
       "change_ytd_pct": -38.09,
       "benchmark": "^HSI",
-      "rel_strength_1m_pct": -2.86,
-      "momentum_score": 41.5,
-      "range_score": 89.4,
+      "rel_strength_1m_pct": -3.74,
+      "momentum_score": 55.2,
+      "range_score": 88.2,
       "dividend_yield_pct": 0.77,
       "price_to_book": null,
       "debt_to_equity": null,
@@ -910,10 +910,6 @@
       "upside_to_target_pct": null,
       "target_status": "no_coverage",
       "history": [
-        {
-          "date": "2026-08-21",
-          "close": 9.9771
-        },
         {
           "date": "2026-08-24",
           "close": 9.6152
@@ -1267,6 +1263,10 @@
           "close": 7.35
         },
         {
+          "date": "2026-12-30",
+          "close": 7.39
+        },
+        {
           "date": "2026-12-31",
           "close": 7.38
         }
@@ -1282,13 +1282,13 @@
       "yfinance_keystats_url": "https://finance.yahoo.com/quote/HST.SI/key-statistics",
       "last_price": 0.573,
       "last_date": "2026-12-31",
-      "change_1d_pct": 0.0,
-      "change_1w_pct": -1.21,
-      "change_1m_pct": -2.55,
+      "change_1d_pct": -0.35,
+      "change_1w_pct": -2.05,
+      "change_1m_pct": -1.21,
       "change_ytd_pct": -37.92,
       "benchmark": "^HSI",
-      "rel_strength_1m_pct": -2.43,
-      "momentum_score": 41.8,
+      "rel_strength_1m_pct": -1.09,
+      "momentum_score": 57.0,
       "range_score": 99.0,
       "dividend_yield_pct": 0.0,
       "price_to_book": null,
@@ -1303,10 +1303,6 @@
       "upside_to_target_pct": null,
       "target_status": "no_coverage",
       "history": [
-        {
-          "date": "2026-08-25",
-          "close": 0.732
-        },
         {
           "date": "2026-08-26",
           "close": 0.736
@@ -1658,6 +1654,10 @@
         {
           "date": "2026-12-29",
           "close": 0.573
+        },
+        {
+          "date": "2026-12-30",
+          "close": 0.575
         },
         {
           "date": "2026-12-31",
@@ -5618,12 +5618,12 @@
       "debt_to_equity": 71.28,
       "payout_ratio": 9.5161,
       "next_earnings_date": null,
-      "target_mean": 0.94074506,
-      "target_high": 1.0355415,
-      "target_low": 0.79292893,
+      "target_mean": 0.94065607,
+      "target_high": 1.0354435,
+      "target_low": 0.79285395,
       "num_analysts": 14,
       "recommendation": "none",
-      "upside_to_target_pct": 22.17,
+      "upside_to_target_pct": 22.16,
       "target_status": "covered",
       "history": [
         {
