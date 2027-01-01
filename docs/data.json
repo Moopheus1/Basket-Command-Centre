@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2027-01-01 07:46:56 UTC",
+  "last_updated_utc": "2027-01-01 16:14:06 UTC",
   "instrument_count": 25,
   "error_count": 0,
   "benchmarks": {
@@ -32,12 +32,12 @@
       "applies_to": "TECH",
       "name": "ISHARESHSTECH",
       "currency": "HKD",
-      "last_price": 7.39,
-      "last_date": "2026-12-30",
-      "change_1d_pct": 0.54,
-      "change_1w_pct": -0.61,
-      "change_1m_pct": -2.85,
-      "change_ytd_pct": -38.01
+      "last_price": 7.38,
+      "last_date": "2026-12-31",
+      "change_1d_pct": -0.14,
+      "change_1w_pct": -1.8,
+      "change_1m_pct": -3.86,
+      "change_ytd_pct": -38.09
     }
   },
   "sector_rotation": [
@@ -84,12 +84,12 @@
     {
       "category": "HK/SGX ETF",
       "count": 2,
-      "avg_1d_pct": 0.44,
-      "avg_1w_pct": -0.74,
-      "avg_1m_pct": -2.53,
+      "avg_1d_pct": -0.24,
+      "avg_1w_pct": -1.92,
+      "avg_1m_pct": -2.54,
       "benchmark": "^HSI",
       "benchmark_1m_pct": -0.12,
-      "rel_to_benchmark_1m_pct": -2.41
+      "rel_to_benchmark_1m_pct": -2.42
     }
   ],
   "instruments": [
@@ -116,12 +116,12 @@
       "debt_to_equity": 37.89,
       "payout_ratio": 0.10569999,
       "next_earnings_date": "2026-10-29",
-      "target_mean": 101.94446,
-      "target_high": 134.85751,
-      "target_low": 59.936413,
+      "target_mean": 101.90978,
+      "target_high": 134.81163,
+      "target_low": 59.916023,
       "num_analysts": 23,
       "recommendation": "buy",
-      "upside_to_target_pct": 70.33,
+      "upside_to_target_pct": 70.28,
       "target_status": "covered",
       "history": [
         {
@@ -887,16 +887,16 @@
       "yfinance_url": "https://finance.yahoo.com/quote/3067.HK",
       "yfinance_analysis_url": "https://finance.yahoo.com/quote/3067.HK/analysis",
       "yfinance_keystats_url": "https://finance.yahoo.com/quote/3067.HK/key-statistics",
-      "last_price": 7.39,
-      "last_date": "2026-12-30",
-      "change_1d_pct": 0.54,
-      "change_1w_pct": -0.61,
-      "change_1m_pct": -2.85,
-      "change_ytd_pct": -38.01,
+      "last_price": 7.38,
+      "last_date": "2026-12-31",
+      "change_1d_pct": -0.14,
+      "change_1w_pct": -1.8,
+      "change_1m_pct": -3.86,
+      "change_ytd_pct": -38.09,
       "benchmark": "^HSI",
-      "rel_strength_1m_pct": -2.73,
-      "momentum_score": 41.6,
-      "range_score": 89.0,
+      "rel_strength_1m_pct": -3.74,
+      "momentum_score": 55.2,
+      "range_score": 88.2,
       "dividend_yield_pct": 0.77,
       "price_to_book": null,
       "debt_to_equity": null,
@@ -910,10 +910,6 @@
       "upside_to_target_pct": null,
       "target_status": "no_coverage",
       "history": [
-        {
-          "date": "2026-08-21",
-          "close": 9.9771
-        },
         {
           "date": "2026-08-24",
           "close": 9.6152
@@ -1269,6 +1265,10 @@
         {
           "date": "2026-12-30",
           "close": 7.39
+        },
+        {
+          "date": "2026-12-31",
+          "close": 7.38
         }
       ]
     },
@@ -1280,16 +1280,16 @@
       "yfinance_url": "https://finance.yahoo.com/quote/HST.SI",
       "yfinance_analysis_url": "https://finance.yahoo.com/quote/HST.SI/analysis",
       "yfinance_keystats_url": "https://finance.yahoo.com/quote/HST.SI/key-statistics",
-      "last_price": 0.575,
-      "last_date": "2026-12-30",
-      "change_1d_pct": 0.35,
-      "change_1w_pct": -0.86,
-      "change_1m_pct": -2.21,
-      "change_ytd_pct": -37.7,
+      "last_price": 0.573,
+      "last_date": "2026-12-31",
+      "change_1d_pct": -0.35,
+      "change_1w_pct": -2.05,
+      "change_1m_pct": -1.21,
+      "change_ytd_pct": -37.92,
       "benchmark": "^HSI",
-      "rel_strength_1m_pct": -2.09,
-      "momentum_score": 42.0,
-      "range_score": 98.9,
+      "rel_strength_1m_pct": -1.09,
+      "momentum_score": 57.0,
+      "range_score": 99.0,
       "dividend_yield_pct": 0.0,
       "price_to_book": null,
       "debt_to_equity": null,
@@ -1303,10 +1303,6 @@
       "upside_to_target_pct": null,
       "target_status": "no_coverage",
       "history": [
-        {
-          "date": "2026-08-25",
-          "close": 0.732
-        },
         {
           "date": "2026-08-26",
           "close": 0.736
@@ -1662,6 +1658,10 @@
         {
           "date": "2026-12-30",
           "close": 0.575
+        },
+        {
+          "date": "2026-12-31",
+          "close": 0.573
         }
       ]
     },
@@ -5618,12 +5618,12 @@
       "debt_to_equity": 71.28,
       "payout_ratio": 9.5161,
       "next_earnings_date": null,
-      "target_mean": 0.9371394,
-      "target_high": 1.0315726,
-      "target_low": 0.7898899,
+      "target_mean": 0.9370281,
+      "target_high": 1.03145,
+      "target_low": 0.78979605,
       "num_analysts": 14,
       "recommendation": "none",
-      "upside_to_target_pct": 21.71,
+      "upside_to_target_pct": 21.69,
       "target_status": "covered",
       "history": [
         {
